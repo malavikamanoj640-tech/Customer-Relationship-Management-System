@@ -617,7 +617,7 @@ The application can be tested across the following areas:
 
 ---
 
-## 📸 Screenshots
+## User Interface
 
 <img width="1915" height="897" alt="CRM1" src="https://github.com/user-attachments/assets/a96781de-0f1a-45d6-9f17-05b39df83ec9" />
 
@@ -625,7 +625,7 @@ The application can be tested across the following areas:
 
 <img width="1036" height="877" alt="CRM3" src="https://github.com/user-attachments/assets/ddcb57e8-dbc2-431b-a809-fb204462545f" />
 
-**AFTER LOGGING IN**
+## AFTER LOGGING IN
 <img width="1891" height="913" alt="CRM5" src="https://github.com/user-attachments/assets/f5b90cdc-4936-4dad-9862-1f957398ae03" />
 
 <img width="1685" height="913" alt="CRM6" src="https://github.com/user-attachments/assets/26539f1c-5b20-4256-a120-9d92b0791594" />
@@ -640,12 +640,12 @@ The application can be tested across the following areas:
 
 
 
-**USER DASHBOARD**
+## USER DASHBOARD
 
 <img width="1913" height="901" alt="CRM10" src="https://github.com/user-attachments/assets/3c6faab6-6306-46cf-9063-fdbc6af84b9d" />
 
 
-**ADMIN DASHBOARD**
+## ADMIN DASHBOARD
 
 <img width="1882" height="882" alt="crm13" src="https://github.com/user-attachments/assets/40c358b2-ba57-479b-aca5-e202a843db89" />
 
