@@ -669,7 +669,7 @@ This project is developed for educational and project-development purposes.
 
 ## 👩‍💻 Developed By
 
-**ShopEasy Development Team**
+**Malavika Manoj**
 
 A CRM and e-commerce web application developed using **Java, JSP, Servlets, MySQL, JDBC, HTML, CSS and JavaScript**.
 
